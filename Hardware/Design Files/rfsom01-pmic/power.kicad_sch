@@ -5963,16 +5963,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 172.72) (xy 101.6 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4569e248-3e9b-41bd-815d-46deb47be13e")
-	)
-	(wire
-		(pts
 			(xy 92.71 59.69) (xy 92.71 66.04)
 		)
 		(stroke
@@ -6333,7 +6323,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 170.18) (xy 99.06 170.18)
+			(xy 99.06 170.18) (xy 113.03 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6673,16 +6663,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 172.72) (xy 101.6 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0991184-e307-4d6a-9113-71ffb9db4a57")
-	)
-	(wire
-		(pts
 			(xy 27.94 88.9) (xy 27.94 83.82)
 		)
 		(stroke
@@ -6783,7 +6763,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 167.64) (xy 104.14 167.64)
+			(xy 99.06 167.64) (xy 113.03 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7162,7 +7142,7 @@
 		(uuid "fde00476-9a25-43da-9d01-331dec450499")
 	)
 	(label "VTT_PGOOD"
-		(at 113.03 172.72 180)
+		(at 113.03 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8423,7 +8403,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "322248ff-b792-463f-a66f-325952e13d50")
 		(property "Reference" "#PWR059"
 			(at 31.75 165.1 0)
@@ -8436,15 +8415,14 @@
 				)
 			)
 		)
-		(property "Value" "+VCC_1V5"
-			(at 24.13 165.0999 90)
+		(property "Value" "+VCC_DDR"
+			(at 19.812 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -11829,7 +11807,7 @@
 	)
 	(symbol
 		(lib_id "Miscellaneous:+VTT_REF")
-		(at 104.14 167.64 270)
+		(at 113.03 167.64 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11840,7 +11818,7 @@
 		(fields_autoplaced yes)
 		(uuid "a59f33a7-50ab-4cee-9651-f293d60ec667")
 		(property "Reference" "#PWR075"
-			(at 100.33 167.64 0)
+			(at 109.22 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11851,7 +11829,7 @@
 			)
 		)
 		(property "Value" "+VTT_REF"
-			(at 107.95 167.6399 90)
+			(at 116.84 167.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11862,7 +11840,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 167.64 0)
+			(at 113.03 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11873,7 +11851,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 167.64 0)
+			(at 113.03 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11884,7 +11862,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 167.64 0)
+			(at 113.03 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12487,7 +12465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6849e4e-b0a4-4609-aec0-1715c3352f3d")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR067`"
 			(at 64.77 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -12498,7 +12476,7 @@
 				)
 			)
 		)
-		(property "Value" "+VCC_1V5"
+		(property "Value" "+VCC_DDR"
 			(at 64.77 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12547,7 +12525,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/ceac2058-f987-4d52-8794-6a6fed33f615"
-					(reference "#PWR067")
+					(reference "#PWR067`")
 					(unit 1)
 				)
 			)
