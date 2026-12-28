@@ -472,7 +472,7 @@
         "uuid": "09b03cfe-cee0-482e-8263-f8bf062d55de"
       }
     ],
-    "used_designators": "#PWR1-16,#PWR42-128,#PWR133-137,#PWR187-189,#PWR195-218,#PWR067`1,C1-34,C76-83,FB1-3,H1-16,J1-6,L1-8,R1-16,R24-26,U1-4,U10",
+    "used_designators": "#PWR1-17,#PWR22-29,#PWR38-39,#PWR41-143,#PWR187-192,#PWR195-227,#PWR067`1-2,C1-43,C76-88,D5-8,FB1-3,H1-16,J1-6,L1-8,Q1,R1-33,SW1-2,U1-5,U10",
     "variants": []
   },
   "sheets": [
@@ -491,6 +491,10 @@
     [
       "f6daf1de-81b3-4137-b786-a7c3a462a2c9",
       "mcu"
+    ],
+    [
+      "3558e89d-3e5a-4200-997e-93012ad917ce",
+      "interface"
     ]
   ],
   "text_variables": {},

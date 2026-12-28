@@ -1679,7 +1679,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Resistors:RC0603FR-0710KL"
+		(symbol "Resistors:RC0603FR-074K7L"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1702,7 +1702,7 @@
 					)
 				)
 			)
-			(property "Value" "RC0603FR-0710KL"
+			(property "Value" "RC0603FR-074K7L"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1735,7 +1735,7 @@
 					)
 				)
 			)
-			(property "Description" "RES 10K OHM 1% 1/10W 0603"
+			(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1746,7 +1746,7 @@
 					)
 				)
 			)
-			(property "Resistance" "10K"
+			(property "Resistance" "4.7K"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1756,7 +1756,7 @@
 					)
 				)
 			)
-			(symbol "RC0603FR-0710KL_0_1"
+			(symbol "RC0603FR-074K7L_0_1"
 				(rectangle
 					(start -1.016 -2.032)
 					(end 1.016 -5.715)
@@ -1793,7 +1793,7 @@
 					)
 				)
 			)
-			(symbol "RC0603FR-0710KL_1_1"
+			(symbol "RC0603FR-074K7L_1_1"
 				(pin passive line
 					(at 0 0 270)
 					(length 1.27)
@@ -2161,16 +2161,16 @@
 		(uuid "c37e2806-66a6-44a8-9243-3c44ef1a95c3")
 	)
 	(junction
-		(at 68.58 115.57)
+		(at 69.85 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1b0f1dd-5dc7-4567-b268-3a147321f55f")
 	)
 	(junction
-		(at 68.58 102.87)
+		(at 69.85 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "db9de426-1653-46d3-8ebe-11ca97d8967f")
+		(uuid "ed2c1492-6b2b-4117-974a-f6d8e9da554c")
 	)
 	(wire
 		(pts
@@ -2221,16 +2221,6 @@
 			(type default)
 		)
 		(uuid "18a62c14-e064-47f5-bcbc-ffb8894c80b5")
-	)
-	(wire
-		(pts
-			(xy 68.58 115.57) (xy 116.84 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19ed432d-d778-461e-a808-c9699430ad0b")
 	)
 	(wire
 		(pts
@@ -2304,7 +2294,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 115.57) (xy 68.58 115.57)
+			(xy 57.15 115.57) (xy 116.84 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2354,7 +2344,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 113.03) (xy 68.58 115.57)
+			(xy 69.85 113.03) (xy 69.85 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2424,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 100.33) (xy 68.58 105.41)
+			(xy 69.85 100.33) (xy 69.85 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2461,6 +2451,16 @@
 			(type default)
 		)
 		(uuid "aa68dd93-a287-4a2b-89f6-ba490b36e016")
+	)
+	(wire
+		(pts
+			(xy 69.85 102.87) (xy 69.85 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab24e78a-10f2-4daa-88fd-cd5fb60be213")
 	)
 	(wire
 		(pts
@@ -2544,7 +2544,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 102.87) (xy 68.58 102.87)
+			(xy 60.96 102.87) (xy 69.85 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3072,6 +3072,99 @@
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/f6daf1de-81b3-4137-b786-a7c3a462a2c9"
 					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Resistors:RC0603FR-074K7L")
+		(at 60.96 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31226bfe-2a20-4b28-a261-bea986f0a7f1")
+		(property "Reference" "R31"
+			(at 63.5 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RC0603FR-074K7L"
+			(at 60.96 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
+			(at 60.96 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "4.7K"
+			(at 63.5 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "5fe251b1-004f-425a-8ec5-09ef6d9a54b8")
+		)
+		(pin "2"
+			(uuid "6c05023f-d3ab-4fe8-a3e9-1cb0b5f66e4a")
+		)
+		(instances
+			(project "rfsom01-pmic"
+				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/f6daf1de-81b3-4137-b786-a7c3a462a2c9"
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -3744,99 +3837,6 @@
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/f6daf1de-81b3-4137-b786-a7c3a462a2c9"
 					(reference "C80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Resistors:RC0603FR-0710KL")
-		(at 68.58 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6205e28b-648b-412f-a57e-dc1994e93f70")
-		(property "Reference" "R26"
-			(at 71.12 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RC0603FR-0710KL"
-			(at 68.58 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 68.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 68.58 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10K"
-			(at 71.12 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "4d3f9c25-5e60-44d6-9805-761ed12732d5")
-		)
-		(pin "2"
-			(uuid "192d1a20-5e2a-45cd-b392-c73e6bcf2c63")
-		)
-		(instances
-			(project "rfsom01-pmic"
-				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/f6daf1de-81b3-4137-b786-a7c3a462a2c9"
-					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -4589,7 +4589,7 @@
 	)
 	(symbol
 		(lib_id "Miscellaneous:+VCC_3V3")
-		(at 68.58 100.33 0)
+		(at 69.85 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4600,7 +4600,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee3334c6-7859-4bf9-9612-326ed15ce1c6")
 		(property "Reference" "#PWR081"
-			(at 68.58 104.14 0)
+			(at 69.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4611,7 +4611,7 @@
 			)
 		)
 		(property "Value" "+VCC_3V3"
-			(at 68.58 95.25 0)
+			(at 69.85 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4621,7 +4621,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 100.33 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4632,7 +4632,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 100.33 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4643,7 +4643,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 100.33 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4914,8 +4914,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Resistors:RC0603FR-0710KL")
-		(at 60.96 105.41 0)
+		(lib_id "Resistors:RC0603FR-074K7L")
+		(at 69.85 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4924,9 +4924,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f8dedb76-5568-45e0-a1bb-1a07634c72dc")
-		(property "Reference" "R25"
-			(at 63.5 107.9499 0)
+		(uuid "f9995408-d6cb-42ae-8eb4-3129221b9519")
+		(property "Reference" "R32"
+			(at 72.39 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4936,8 +4936,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RC0603FR-0710KL"
-			(at 60.96 100.33 0)
+		(property "Value" "RC0603FR-074K7L"
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4947,8 +4947,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 60.96 102.87 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4959,7 +4959,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 105.41 0)
+			(at 69.85 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4969,8 +4969,8 @@
 				)
 			)
 		)
-		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 60.96 105.41 0)
+		(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
+			(at 69.85 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4980,8 +4980,8 @@
 				)
 			)
 		)
-		(property "Resistance" "10K"
-			(at 63.5 110.4899 0)
+		(property "Resistance" "4.7K"
+			(at 72.39 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4992,15 +4992,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "72280c6a-84a5-4fa0-9c2b-1462b9db1943")
+			(uuid "e0704ad7-cff6-43d3-9d9c-504f65e7ad2c")
 		)
 		(pin "2"
-			(uuid "e189376b-b03a-4fb6-914b-12d06f1bdf98")
+			(uuid "4f9ae006-038a-42cf-89f8-38fbb4f8eaf4")
 		)
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/f6daf1de-81b3-4137-b786-a7c3a462a2c9"
-					(reference "R25")
+					(reference "R32")
 					(unit 1)
 				)
 			)
