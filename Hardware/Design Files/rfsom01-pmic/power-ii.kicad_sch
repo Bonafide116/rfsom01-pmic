@@ -3600,7 +3600,7 @@
 	)
 	(text "RES NETWORK FOR ADJ VARIANT.\nIF USING FIXED VARIANT OF REG,\nSHORT R_L AND DNI R_H."
 		(exclude_from_sim no)
-		(at 73.406 106.934 0)
+		(at 111.76 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
