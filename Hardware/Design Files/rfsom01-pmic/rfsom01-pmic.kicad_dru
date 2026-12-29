@@ -1,0 +1,17 @@
+(version 1)
+(rule "Minimum clearance 1"
+	(constraint clearance (min 0.1016mm))
+)
+(rule "Minimum connection width 1"
+	(constraint connection_width (min 0.127mm))
+)
+(rule "Routing width 1"
+	(constraint track_width (min 0.127mm) (opt 0.127mm) (max 0.127mm))
+)
+(rule "Copper to hole clearance 1"
+	(constraint hole_clearance (min 0.1524mm))
+)
+(rule "Vias under SMD 1"
+	(constraint disallow buried_via)
+	(condition "A.Pad_Type == 'SMD'")
+)
