@@ -4101,7 +4101,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 182.88) (xy 30.48 187.96)
+			(xy 275.59 39.37) (xy 275.59 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4221,7 +4221,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 170.18) (xy 30.48 175.26)
+			(xy 275.59 26.67) (xy 275.59 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4561,7 +4561,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 175.26) (xy 30.48 175.26)
+			(xy 270.51 31.75) (xy 275.59 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4601,7 +4601,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 182.88) (xy 30.48 182.88)
+			(xy 270.51 39.37) (xy 275.59 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5880,7 +5880,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 118.11 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +5959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6281,7 +6281,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 22.86 182.88 90)
+		(at 267.97 39.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6292,7 +6292,7 @@
 		(fields_autoplaced yes)
 		(uuid "2889c15c-4545-4015-b6e4-3b8428d8f363")
 		(property "Reference" "H2"
-			(at 21.59 179.07 90)
+			(at 266.7 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6302,7 +6302,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 22.8599 180.34 0)
+			(at 267.9699 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6313,8 +6313,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 22.86 182.88 0)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
+			(at 267.97 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6325,7 +6325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 182.88 0)
+			(at 267.97 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6336,7 +6336,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 22.86 182.88 0)
+			(at 267.97 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6438,7 +6438,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 22.86 175.26 90)
+		(at 267.97 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6449,7 +6449,7 @@
 		(fields_autoplaced yes)
 		(uuid "3195d286-b18e-4a03-b71f-9678c3f42169")
 		(property "Reference" "H1"
-			(at 21.59 171.45 90)
+			(at 266.7 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6459,7 +6459,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 22.8599 172.72 0)
+			(at 267.9699 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,8 +6470,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 22.86 175.26 0)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
+			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,7 +6482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 175.26 0)
+			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6493,7 +6493,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 22.86 175.26 0)
+			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,7 +6549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 156.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7341,7 +7341,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 156.21 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -7731,7 +7731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 99.06 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7810,7 +7810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 137.16 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7857,7 +7857,7 @@
 	)
 	(symbol
 		(lib_id "Miscellaneous:+VIN_5V0")
-		(at 30.48 170.18 0)
+		(at 275.59 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7868,7 +7868,7 @@
 		(fields_autoplaced yes)
 		(uuid "88bbd8f3-46c1-4742-8db9-531e0add6947")
 		(property "Reference" "#PWR0210"
-			(at 30.48 173.99 0)
+			(at 275.59 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7879,7 +7879,7 @@
 			)
 		)
 		(property "Value" "+VIN_5V0"
-			(at 30.48 165.1 0)
+			(at 275.59 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7889,7 +7889,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 170.18 0)
+			(at 275.59 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7900,7 +7900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 170.18 0)
+			(at 275.59 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7911,7 +7911,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.48 170.18 0)
+			(at 275.59 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +7965,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8713,7 +8713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 41.91 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -8792,7 +8792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 137.16 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9050,7 +9050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 41.91 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9386,7 +9386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 60.96 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9543,7 +9543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 118.11 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9762,7 +9762,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 30.48 187.96 0)
+		(at 275.59 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9773,7 +9773,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc2fbe8c-2e8f-412f-8b4f-370fc7e7523e")
 		(property "Reference" "#PWR0211"
-			(at 30.48 194.31 0)
+			(at 275.59 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9784,7 +9784,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 30.48 193.04 0)
+			(at 275.59 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9794,7 +9794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 187.96 0)
+			(at 275.59 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9805,7 +9805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 187.96 0)
+			(at 275.59 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9816,7 +9816,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 187.96 0)
+			(at 275.59 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +9950,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 60.96 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10668,7 +10668,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 80.01 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -10747,7 +10747,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
 			(at 99.06 182.88 0)
 			(hide yes)
 			(show_name no)
