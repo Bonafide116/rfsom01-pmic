@@ -61,7 +61,7 @@
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
           "min_clearance": 0.127,
-          "min_island_area": 9.99999999996,
+          "min_island_area": 10.0,
           "min_thickness": 0.127,
           "pad_connection": 2,
           "remove_islands": 0,
@@ -657,6 +657,24 @@
           "label": "Capacitance",
           "name": "Capacitance",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Impedance",
+          "name": "Impedance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part Number",
+          "name": "Part Number",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -707,7 +725,7 @@
         "uuid": "09b03cfe-cee0-482e-8263-f8bf062d55de"
       }
     ],
-    "used_designators": "#PWR1-19,#PWR22-29,#PWR38-174,#PWR187-192,#PWR195-227,#PWR067`1-2,C1-51,C76-88,D5-10,FB1-3,H1-16,J1-6,L1-8,Q1-3,R1-46,SW1-3,U1-10",
+    "used_designators": "#PWR1-174,#PWR187-192,#PWR195-228,#PWR067`1-2,C1-60,C76-88,D1-10,FB1-3,H1-16,J1-6,L1-8,Q1-3,R1-47,SW1-3,TP1-2,U1-10",
     "variants": []
   },
   "sheets": [

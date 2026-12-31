@@ -591,13 +591,51 @@
 			(symbol "0541043031_0_1"
 				(rectangle
 					(start 0 0)
-					(end 3.81 -78.74)
+					(end 3.81 -83.82)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+			)
+			(symbol "0541043031_1_0"
+				(pin unspecified line
+					(at -2.54 -78.74 0)
+					(length 2.54)
+					(name "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -81.28 0)
+					(length 2.54)
+					(name "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -2071,6 +2109,12 @@
 		)
 	)
 	(junction
+		(at 149.86 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04fad352-7709-4f20-a1a5-2843d34d183a")
+	)
+	(junction
 		(at 137.16 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2111,6 +2155,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45aed192-29df-415f-bc15-5f981b10a0d9")
+	)
+	(junction
+		(at 149.86 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47b0728f-2d2a-4dc7-a62f-99207e31de93")
 	)
 	(junction
 		(at 226.695 38.1)
@@ -2209,6 +2259,16 @@
 			(type default)
 		)
 		(uuid "02179ec9-7d36-4101-8e42-8daf49463675")
+	)
+	(wire
+		(pts
+			(xy 149.86 59.69) (xy 153.67 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04c0d01c-9417-408d-8947-fa26d4b1c7a2")
 	)
 	(wire
 		(pts
@@ -2502,6 +2562,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 59.69) (xy 149.86 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db72cbc-df23-44d5-9e8f-ab9fe4ec2adf")
+	)
+	(wire
+		(pts
 			(xy 140.97 67.31) (xy 137.16 67.31)
 		)
 		(stroke
@@ -2732,7 +2802,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 53.34) (xy 149.86 62.23)
+			(xy 149.86 53.34) (xy 149.86 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2819,6 +2889,16 @@
 			(type default)
 		)
 		(uuid "b81a973a-f3f9-482e-9f5d-0a601500b19d")
+	)
+	(wire
+		(pts
+			(xy 149.86 57.15) (xy 149.86 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b82eeaca-bf19-47cb-8135-567aaaa415af")
 	)
 	(wire
 		(pts
@@ -2929,6 +3009,16 @@
 			(type default)
 		)
 		(uuid "d3f6d133-e999-41b3-9bd5-8759ceb840d9")
+	)
+	(wire
+		(pts
+			(xy 149.86 57.15) (xy 153.67 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d95e7489-8c9f-4a24-aa13-8f6849efacc7")
 	)
 	(wire
 		(pts
@@ -3400,6 +3490,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 129.54 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6ba27b1e-d72f-41aa-9698-ffde03fc7c4d")
 		)
@@ -3481,6 +3582,17 @@
 			)
 		)
 		(property "Part Number" "CL10B105KP8NNNC"
+			(at 226.695 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
 			(at 226.695 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3580,6 +3692,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 209.55 98.425 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a66f9a54-a472-409c-a654-5781903792df")
 		)
@@ -3660,6 +3783,17 @@
 			)
 		)
 		(property "Part Number" "LTST-C19HE1WT"
+			(at 220.345 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
 			(at 220.345 93.345 0)
 			(hide yes)
 			(show_name no)
@@ -3756,6 +3890,17 @@
 		)
 		(property "Part Number" "RC0603FR-07390KL"
 			(at 134.62 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 134.62 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3930,6 +4075,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 209.55 93.345 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bebdd68-f2ec-4b0c-957d-4993df0f4f7a")
 		)
@@ -4002,6 +4158,17 @@
 		)
 		(property "Description" ""
 			(at 48.26 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 48.26 40.64 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4157,7 +4324,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN FFC FPC TOP 30POS 0.5MM R/A"
 			(at 156.21 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4168,6 +4335,17 @@
 			)
 		)
 		(property "Part Number" "0541043031"
+			(at 156.21 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
 			(at 156.21 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4267,6 +4445,12 @@
 		)
 		(pin "1"
 			(uuid "d7ad6cc9-0bca-4fe0-a79f-ab1a37ae790c")
+		)
+		(pin "32"
+			(uuid "6410cedf-53d9-4be5-9363-d080236132f3")
+		)
+		(pin "31"
+			(uuid "45e3c5a1-7199-4b18-977c-e4042aafcdf2")
 		)
 		(instances
 			(project "rfsom01-pmic"
@@ -4429,6 +4613,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 113.03 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2041fc69-c5bb-43e4-9675-5a4b0757117a")
 		)
@@ -4509,6 +4704,17 @@
 		)
 		(property "Part Number" "RC0603FR-0710KL"
 			(at 67.945 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 67.945 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,6 +4891,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 48.26 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a7c2f60-cd78-4f85-b38e-145c7c91447d")
 		)
@@ -4765,6 +4982,17 @@
 		)
 		(property "Part Number" "RC0603FR-07100RL"
 			(at 209.55 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 209.55 88.265 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4930,6 +5158,17 @@
 		)
 		(property "Part Number" "CL10B105KP8NNNC"
 			(at 144.78 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 144.78 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,6 +5652,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 201.295 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "217d6269-9816-40f8-8194-c2b03c44c493")
 		)
@@ -5493,6 +5743,17 @@
 		)
 		(property "Part Number" "CL10A475KO8NNNC"
 			(at 124.46 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 124.46 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5670,6 +5931,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 104.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b045ad6-fcec-4df4-be15-552a090adf53")
 		)
@@ -5742,6 +6014,17 @@
 		)
 		(property "Description" ""
 			(at 67.945 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 67.945 40.64 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5906,6 +6189,17 @@
 				)
 			)
 		)
+		(property "Impedance/Frequency" ""
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3fb5e787-d834-43b1-ae7c-b50a60e6faa3")
 		)
@@ -5982,6 +6276,17 @@
 			)
 		)
 		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 16V"
+			(at 228.6 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
 			(at 228.6 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6078,6 +6383,17 @@
 		)
 		(property "Part Number" "CL10B105KP8NNNC"
 			(at 144.78 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance/Frequency" ""
+			(at 144.78 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
