@@ -20652,11 +20652,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b143ec8a-c28b-43df-97cc-4bc8ce7f78b4")
-		(at 141.83 117.93)
+		(at 134.25 123.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R25"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "1d8d8a6e-ed36-4a96-8808-99d5c754183b")
 			(effects
@@ -20667,7 +20667,7 @@
 			)
 		)
 		(property "Value" "RT0603FRE13100KL"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "2d8b7875-b3c6-4922-bf87-049bebcb6e7d")
 			(effects
@@ -20678,7 +20678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c042796b-bce5-4c19-ace6-4b6db28e1a75")
@@ -20689,7 +20689,7 @@
 			)
 		)
 		(property "Description" "RES 100K OHM 1% 1/10W 0603"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "039387f5-f8c6-4cdb-b7c6-fea76c94676a")
@@ -20700,7 +20700,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c5f7c934-d645-4bb3-8be1-29d1bfe695ce")
@@ -20712,7 +20712,7 @@
 			)
 		)
 		(property "Resistance" "100K"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -20778,7 +20778,7 @@
 			(uuid "40be709f-dd9e-4707-b59c-764a096e3bea")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "f4ce93b7-6fc2-4bad-b12f-d83beccddb1e")
 			(effects
@@ -20789,7 +20789,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0)
+			(at -0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20799,7 +20799,7 @@
 			(uuid "32f52672-911f-4e8e-b571-f20d699c404e")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0)
+			(at 0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25761,7 +25761,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ddaeff36-32c6-413f-9fc5-660ab3143b05")
-		(at 141.7 125.5)
+		(at 142.2 124.9)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D9"
@@ -28657,6 +28657,22 @@
 		(uuid "d8ed7cb9-6999-4933-968c-e26557cd3048")
 	)
 	(segment
+		(start 125.1375 107.65)
+		(end 125.2875 107.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+VCC_PL")
+		(uuid "8a34dc89-8115-40d3-a73d-4fafc3364b1b")
+	)
+	(segment
+		(start 125.1375 109.4)
+		(end 125.1375 107.65)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+VCC_PL")
+		(uuid "c2ac09d6-74d7-4909-8b3b-4b77b2039325")
+	)
+	(segment
 		(start 125.2875 94)
 		(end 125.1375 93.85)
 		(width 0.2)
@@ -28743,22 +28759,6 @@
 		(layer "B.Cu")
 		(net "Net-(U2-FB_B1)")
 		(uuid "aecea655-e9d1-4179-a321-e348153722d1")
-	)
-	(segment
-		(start 125.1375 107.65)
-		(end 125.2875 107.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+VCC_PL")
-		(uuid "8a34dc89-8115-40d3-a73d-4fafc3364b1b")
-	)
-	(segment
-		(start 125.1375 109.4)
-		(end 125.1375 107.65)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+VCC_PL")
-		(uuid "c2ac09d6-74d7-4909-8b3b-4b77b2039325")
 	)
 	(segment
 		(start 140.7375 109.2984)
