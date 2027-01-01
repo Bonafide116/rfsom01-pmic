@@ -15,3 +15,6 @@
 	(constraint disallow buried_via)
 	(condition "A.Pad_Type == 'SMD'")
 )
+(rule "Copper to edge clearance 1"
+	(constraint edge_clearance (min 0.1524mm))
+)

@@ -5440,6 +5440,16 @@
 		)
 		(uuid "19cf439d-741b-493d-80d4-3a5c434aff68")
 	)
+	(text "TERMINATE VOS NEAR LOAD"
+		(exclude_from_sim no)
+		(at 252.222 33.782 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d928addc-b330-45ca-b933-868a5d6b4081")
+	)
 	(text "R_H = R_L (V/0.8 - 1)\n+VCC_3V3 = 0.8 * (R_H/R_L + 1)\n+VCC_3V3 = 0.8 * (620K / 196K + 1)\n+VCC_3V3 = 3.330 V"
 		(exclude_from_sim no)
 		(at 103.886 67.056 0)
@@ -7915,7 +7925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01502fd2-c5ef-4940-b5fd-bbc3e46cddf9")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR081"
 			(at 53.34 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7975,7 +7985,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0138")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -7993,7 +8003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06a85408-036a-4ff0-8149-d8908f6e95f1")
-		(property "Reference" "U3"
+		(property "Reference" "U7"
 			(at 220.98 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8093,7 +8103,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "U3")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -8110,7 +8120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06ff89b8-dcc7-4c3f-b910-8a0307e84931")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR079"
 			(at 48.26 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8170,7 +8180,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR054")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -8187,7 +8197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "076f5c24-4426-4a43-9a5b-eb0312c5631a")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR0107"
 			(at 171.45 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8247,7 +8257,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR068")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -8265,7 +8275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b5c85ef-de45-436c-add4-b4c9f164160b")
-		(property "Reference" "C85"
+		(property "Reference" "C26"
 			(at 22.86 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8351,7 +8361,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C85")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -8368,7 +8378,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c2d3230-b886-4d9f-8c4b-569f5b98e082")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR090"
 			(at 74.93 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8428,7 +8438,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR046")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -8446,7 +8456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0da18033-4dda-446f-82fc-f29b95a41cce")
-		(property "Reference" "R6"
+		(property "Reference" "R23"
 			(at 115.57 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8532,7 +8542,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R6")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -8549,7 +8559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1348d137-cbba-44ea-b722-bb38143fba94")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR0109"
 			(at 180.34 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8609,7 +8619,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR019")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -8626,7 +8636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13e377df-c36f-43f8-b230-bfc79fa9953b")
-		(property "Reference" "R45"
+		(property "Reference" "R30"
 			(at 194.31 93.472 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8710,7 +8720,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R45")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -8727,7 +8737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f15c4e4-d085-400a-aa22-b23594d4770c")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR0115"
 			(at 207.01 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8787,7 +8797,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR062")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -8804,7 +8814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20fff824-38a1-4be6-8e20-1e04ba05adfc")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR091"
 			(at 74.93 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8864,7 +8874,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR06")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -8882,7 +8892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2474fc85-82fa-4df0-9ef4-32cb0bd86447")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR0101"
 			(at 158.75 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8942,7 +8952,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR083")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -8959,7 +8969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26163f58-1807-4570-bfd7-d58347b9cfc1")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR096"
 			(at 113.03 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9019,7 +9029,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR088")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -9036,7 +9046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26f70d71-22c1-46d0-a746-4c61f3d38939")
-		(property "Reference" "R41"
+		(property "Reference" "R34"
 			(at 234.95 92.964 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9120,7 +9130,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R41")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -9138,7 +9148,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27a449e0-2c60-41b8-ade3-1d9efb5b0b1f")
-		(property "Reference" "C19"
+		(property "Reference" "C28"
 			(at 35.56 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9224,7 +9234,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C19")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -9242,7 +9252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3059de1e-b57c-4457-8c7a-048f712689ac")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR0118"
 			(at 231.14 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9302,7 +9312,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0167")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -9319,7 +9329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "334cc4c3-5101-49b5-b1e4-27c129ef6223")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR0105"
 			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9379,7 +9389,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR059")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -9397,7 +9407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "354cfb19-5ac8-4f35-aa2d-b7faba3bb596")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR083"
 			(at 53.34 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9457,7 +9467,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0156")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -9475,7 +9485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e5f5bfa-7468-4734-9a83-052813d9b7ee")
-		(property "Reference" "C10"
+		(property "Reference" "C43"
 			(at 264.16 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9561,7 +9571,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C10")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -9579,7 +9589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ead29e6-9efd-4566-a6ce-e7f2a5ed1996")
-		(property "Reference" "C21"
+		(property "Reference" "C33"
 			(at 128.27 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9665,7 +9675,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C21")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -9684,7 +9694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ede9e37-0219-41a3-b1dc-cd8adb9473ba")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR094"
 			(at 97.79 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9744,7 +9754,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR039")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -9762,7 +9772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44db47d2-43eb-4b17-815b-6224525ab98f")
-		(property "Reference" "C23"
+		(property "Reference" "C34"
 			(at 129.54 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9848,7 +9858,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C23")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -9856,7 +9866,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 259.08 59.69 180)
+		(at 269.24 59.69 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9865,8 +9875,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a3c4dd2-bf30-45fb-a595-3fdcfb276cdd")
-		(property "Reference" "D10"
-			(at 257.81 57.15 90)
+		(property "Reference" "D4"
+			(at 267.97 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9877,7 +9887,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 260.35 57.15 90)
+			(at 270.51 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9888,7 +9898,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 259.08 59.69 0)
+			(at 269.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9899,7 +9909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 59.69 0)
+			(at 269.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9910,7 +9920,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 59.69 0)
+			(at 269.24 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9920,7 +9930,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 259.08 59.69 90)
+			(at 269.24 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9939,7 +9949,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "D10")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -9956,7 +9966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d1a514a-b782-41eb-b6c6-f0a183ff18a5")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR0110"
 			(at 185.42 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10016,7 +10026,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR056")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -10033,7 +10043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e9199e1-b14c-48f4-a2f6-5e92a17d43b7")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR087"
 			(at 60.96 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10093,7 +10103,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR05")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -10111,7 +10121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fcb89c5-1137-43c4-8650-a4ffe767c854")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0116"
 			(at 220.98 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10171,7 +10181,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR09")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -10189,7 +10199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5336f517-b8e4-4c5d-b01b-5e715cc62c1b")
-		(property "Reference" "#PWR067`01"
+		(property "Reference" "#PWR067`02"
 			(at 198.12 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10249,7 +10259,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR067`01")
+					(reference "#PWR067`02")
 					(unit 1)
 				)
 			)
@@ -10266,7 +10276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "534f25b0-6505-4b55-a6bc-fa6aae343bb3")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR073"
 			(at 31.75 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -10326,7 +10336,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR011")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -10344,7 +10354,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54251b69-b8f8-4812-a444-f8c4464f55a0")
-		(property "Reference" "R25"
+		(property "Reference" "R18"
 			(at 55.88 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10428,7 +10438,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R25")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10446,7 +10456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5997ec9f-cff3-4e40-b8cc-8f308dd64dd1")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR084"
 			(at 53.34 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -10506,7 +10516,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0155")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -10523,7 +10533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b2b7068-45f7-4d90-9b15-12e907eab0f2")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0112"
 			(at 200.66 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10583,7 +10593,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0162")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -10601,7 +10611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "628881a9-ec13-476a-a0a7-d4115ffe7506")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0120"
 			(at 238.76 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10661,7 +10671,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0157")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -10680,7 +10690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63c85cde-edb2-4781-9ede-6f68d5625682")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR093"
 			(at 96.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10740,7 +10750,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR040")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -10757,7 +10767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68b553da-be60-4777-8f26-d72875abc978")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0121"
 			(at 241.3 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10817,7 +10827,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0163")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -10834,7 +10844,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "692f0d8b-8b7f-4034-ad7b-4c14b6989265")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR078"
 			(at 43.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10894,7 +10904,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR089")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -10911,7 +10921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6dd3dab4-53ce-4273-93a0-3beac03dadd6")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR092"
 			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -10971,7 +10981,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR072")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -10989,7 +10999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f57a775-04f8-4d6e-b96c-d17e6ee84fde")
-		(property "Reference" "C9"
+		(property "Reference" "C42"
 			(at 251.46 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11075,7 +11085,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C9")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -11093,7 +11103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70dfa17f-cdbd-43f8-b095-3b2525cbea67")
-		(property "Reference" "#PWR0224"
+		(property "Reference" "#PWR0106"
 			(at 167.64 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -11153,7 +11163,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0224")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -11170,7 +11180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71812002-8e65-4b1f-aad5-1f270dc34adf")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR076"
 			(at 31.75 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11230,7 +11240,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR085")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -11248,7 +11258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74edd9ad-2814-4756-aa82-418205f4dc7f")
-		(property "Reference" "R7"
+		(property "Reference" "R24"
 			(at 115.57 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11334,7 +11344,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R7")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -11352,7 +11362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "757925bf-8432-4473-aacf-41fe8063bb43")
-		(property "Reference" "R8"
+		(property "Reference" "R19"
 			(at 63.5 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11438,7 +11448,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R8")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -11455,7 +11465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75896834-36a4-43c9-915a-3d711886fd71")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR0102"
 			(at 158.75 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11515,7 +11525,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR080")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -11532,7 +11542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a467738-78f5-494b-8967-e3f35f896fd0")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR0111"
 			(at 196.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11592,7 +11602,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR060")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -11610,7 +11620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ca5e14b-f6f1-4421-8b44-e9bb6fea4665")
-		(property "Reference" "C8"
+		(property "Reference" "C45"
 			(at 276.86 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11696,7 +11706,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C8")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -11714,7 +11724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7cbfdc0b-4719-4544-ae33-91bee068b62a")
-		(property "Reference" "C17"
+		(property "Reference" "C27"
 			(at 35.56 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11800,7 +11810,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C17")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -11818,7 +11828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d30e3df-b906-4f6b-98eb-c24c48f43ba9")
-		(property "Reference" "C4"
+		(property "Reference" "C39"
 			(at 175.26 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11904,7 +11914,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C4")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -11921,7 +11931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ecfb38e-31f0-4467-b993-99a65e651be1")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0100"
 			(at 137.16 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11981,7 +11991,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0101")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -11998,7 +12008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f4ba7fe-50ba-4736-99a5-d721627e867e")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR099"
 			(at 135.89 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12058,7 +12068,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR091")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -12076,7 +12086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80b9cbb4-cf0b-4c9d-8dc1-2672522cc56e")
-		(property "Reference" "R9"
+		(property "Reference" "R20"
 			(at 63.5 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12162,7 +12172,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R9")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -12180,7 +12190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83524bd4-0762-4b67-8608-919143c71ebf")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR082"
 			(at 53.34 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12240,7 +12250,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR079")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -12258,7 +12268,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85cbdd30-59b7-49ad-91a7-89210761c62c")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR0114"
 			(at 204.47 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -12318,7 +12328,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR057")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -12335,7 +12345,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8603a80c-d9be-4c69-8fd3-0c47b21e9070")
-		(property "Reference" "R1"
+		(property "Reference" "R27"
 			(at 166.37 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12419,7 +12429,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R1")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -12437,7 +12447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b3bc4a7-c9a3-4695-b587-161a1947c698")
-		(property "Reference" "R2"
+		(property "Reference" "R28"
 			(at 177.8 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12521,7 +12531,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R2")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -12529,7 +12539,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 73.66 161.29 180)
+		(at 83.82 161.29 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12538,8 +12548,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b4f2a9b-7436-479a-b423-2dceea669d6c")
-		(property "Reference" "D9"
-			(at 72.39 158.75 90)
+		(property "Reference" "D3"
+			(at 82.55 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12550,7 +12560,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 74.93 158.75 90)
+			(at 85.09 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12561,7 +12571,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 73.66 161.29 0)
+			(at 83.82 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12572,7 +12582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 161.29 0)
+			(at 83.82 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12583,7 +12593,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 161.29 0)
+			(at 83.82 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12593,7 +12603,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 73.66 161.29 90)
+			(at 83.82 161.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12612,7 +12622,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "D9")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -12630,7 +12640,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b72fabd-69da-425a-ae86-de7f67833d66")
-		(property "Reference" "C22"
+		(property "Reference" "C35"
 			(at 139.7 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +12726,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C22")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -12733,7 +12743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eae246b-b6e0-4519-b0bd-c23cedf23f7d")
-		(property "Reference" "R46"
+		(property "Reference" "R32"
 			(at 214.63 92.964 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12817,7 +12827,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R46")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -12835,7 +12845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f214efc-8368-4eb5-b299-861ab27377db")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 77.0733 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12955,7 +12965,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -12973,7 +12983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f918eeb-450e-442e-b6bb-d68e3de692f0")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 77.0733 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13093,7 +13103,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -13111,7 +13121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f9c25ed-6b1b-4461-97f2-00a9c5bb1a9f")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR0108"
 			(at 173.99 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13172,7 +13182,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0165")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -13189,7 +13199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fa4eb63-5424-4db2-a8bb-51f9b53a7f6d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR089"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13249,7 +13259,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR03")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -13267,7 +13277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a01f38ce-c456-4571-b31a-632511321ef5")
-		(property "Reference" "R12"
+		(property "Reference" "R25"
 			(at 115.57 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13353,7 +13363,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R12")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13361,7 +13371,7 @@
 	)
 	(symbol
 		(lib_id "Resistors:RC0603FR-07470RL")
-		(at 265.43 59.69 90)
+		(at 255.27 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13371,8 +13381,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a26b28ce-a8dd-4e6b-a742-f74ce35fbb73")
-		(property "Reference" "R37"
-			(at 269.24 53.34 90)
+		(property "Reference" "R35"
+			(at 259.08 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13382,7 +13392,7 @@
 			)
 		)
 		(property "Value" "RC0603FR-07470RL"
-			(at 260.35 59.69 0)
+			(at 250.19 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13393,7 +13403,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 262.89 59.69 0)
+			(at 252.73 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13404,7 +13414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 59.69 0)
+			(at 255.27 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13415,7 +13425,7 @@
 			)
 		)
 		(property "Description" "RES 470 OHM 1% 1/10W 0603"
-			(at 265.43 59.69 0)
+			(at 255.27 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13426,7 +13436,7 @@
 			)
 		)
 		(property "Resistance" "470R"
-			(at 269.24 55.88 90)
+			(at 259.08 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13436,7 +13446,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 265.43 59.69 90)
+			(at 255.27 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13455,7 +13465,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R37")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -13473,7 +13483,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a29441d1-7292-4281-aea0-0527df80dbb7")
-		(property "Reference" "C18"
+		(property "Reference" "C29"
 			(at 46.99 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13559,7 +13569,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C18")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -13576,7 +13586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2b7c6fc-e6a7-4d3c-8e7f-732982359509")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR074"
 			(at 31.75 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13636,7 +13646,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR073")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -13654,7 +13664,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a31b2063-9af5-4d41-a064-358990d24024")
-		(property "Reference" "C24"
+		(property "Reference" "C36"
 			(at 140.97 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13740,7 +13750,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C24")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -13758,7 +13768,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a55d70f3-05a7-4a5a-b72c-d1add85f3b6c")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 55.88 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13842,7 +13852,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -13859,7 +13869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5664a03-c102-49d5-8d60-b0338a3f7941")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR072"
 			(at 19.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13918,7 +13928,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0141")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -13935,7 +13945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5cc349e-7b9c-461b-996b-9016737bcca9")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR085"
 			(at 60.96 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13995,7 +14005,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR04")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -14013,7 +14023,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a63f378a-742b-4d9f-b133-14661af1ed40")
-		(property "Reference" "C11"
+		(property "Reference" "C44"
 			(at 276.86 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14099,7 +14109,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C11")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -14107,7 +14117,7 @@
 	)
 	(symbol
 		(lib_id "Resistors:RC0603FR-07470RL")
-		(at 80.01 161.29 90)
+		(at 69.85 161.29 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14117,8 +14127,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac1de17f-adba-4bdd-a193-77abdce04168")
-		(property "Reference" "R14"
-			(at 83.82 154.94 90)
+		(property "Reference" "R22"
+			(at 73.66 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14128,7 +14138,7 @@
 			)
 		)
 		(property "Value" "RC0603FR-07470RL"
-			(at 74.93 161.29 0)
+			(at 64.77 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14139,7 +14149,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 77.47 161.29 0)
+			(at 67.31 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14150,7 +14160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 161.29 0)
+			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14161,7 +14171,7 @@
 			)
 		)
 		(property "Description" "RES 470 OHM 1% 1/10W 0603"
-			(at 80.01 161.29 0)
+			(at 69.85 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14172,7 +14182,7 @@
 			)
 		)
 		(property "Resistance" "470R"
-			(at 83.82 157.48 90)
+			(at 73.66 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14182,7 +14192,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 80.01 161.29 90)
+			(at 69.85 161.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14201,7 +14211,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R14")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -14218,7 +14228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adecc295-9985-48ee-a4c0-3dd7e2f27c98")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0125"
 			(at 273.05 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14278,7 +14288,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR077")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -14286,7 +14296,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 73.66 71.12 180)
+		(at 83.82 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14295,8 +14305,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aec75ee4-8188-47e5-a730-40b2e82e2f5e")
-		(property "Reference" "D5"
-			(at 72.39 68.58 90)
+		(property "Reference" "D2"
+			(at 82.55 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14307,7 +14317,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 74.93 68.58 90)
+			(at 85.09 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14318,7 +14328,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 73.66 71.12 0)
+			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14329,7 +14339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 71.12 0)
+			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14340,7 +14350,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 73.66 71.12 0)
+			(at 83.82 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14350,7 +14360,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 73.66 71.12 90)
+			(at 83.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14369,7 +14379,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "D5")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -14386,7 +14396,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0b5919e-4e49-4361-814c-2126d7697d18")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0104"
 			(at 158.75 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14446,7 +14456,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0105")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -14454,7 +14464,7 @@
 	)
 	(symbol
 		(lib_id "Resistors:RC0603FR-07470RL")
-		(at 80.01 71.12 90)
+		(at 69.85 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14464,8 +14474,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6968d68-cd80-4cd1-a658-45ebbfad59c1")
-		(property "Reference" "R23"
-			(at 83.82 64.77 90)
+		(property "Reference" "R21"
+			(at 73.66 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14475,7 +14485,7 @@
 			)
 		)
 		(property "Value" "RC0603FR-07470RL"
-			(at 74.93 71.12 0)
+			(at 64.77 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14486,7 +14496,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 77.47 71.12 0)
+			(at 67.31 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14497,7 +14507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 71.12 0)
+			(at 69.85 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14508,7 +14518,7 @@
 			)
 		)
 		(property "Description" "RES 470 OHM 1% 1/10W 0603"
-			(at 80.01 71.12 0)
+			(at 69.85 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14519,7 +14529,7 @@
 			)
 		)
 		(property "Resistance" "470R"
-			(at 83.82 67.31 90)
+			(at 73.66 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14529,7 +14539,7 @@
 			)
 		)
 		(property "Impedance/Frequency" ""
-			(at 80.01 71.12 90)
+			(at 69.85 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14548,7 +14558,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R23")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -14565,7 +14575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7eae5ac-54e9-43b8-a81e-e99463fe7e3d")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR095"
 			(at 113.03 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -14625,7 +14635,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR045")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -14643,7 +14653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb6ffce8-5442-4993-9880-a6d26fba67a4")
-		(property "Reference" "R39"
+		(property "Reference" "R31"
 			(at 213.36 161.798 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14727,7 +14737,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R39")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -14745,7 +14755,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c02807c5-d63a-4a24-9ba1-d60b463111f5")
-		(property "Reference" "C87"
+		(property "Reference" "C38"
 			(at 162.56 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14831,7 +14841,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C87")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -14849,7 +14859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c412d3fc-2ba9-4440-bcaa-a412bfed8edf")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR0122"
 			(at 242.57 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -14910,7 +14920,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR075")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -14928,7 +14938,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4a03e9a-0516-4c92-9f98-4489591b6e26")
-		(property "Reference" "C1"
+		(property "Reference" "C31"
 			(at 52.07 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15014,7 +15024,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C1")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -15033,7 +15043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c88bc99e-5047-4279-93a6-f5e5335dee6c")
-		(property "Reference" "U9"
+		(property "Reference" "U6"
 			(at 234.95 126.9298 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15170,7 +15180,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "U9")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -15187,7 +15197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca76ec4c-e7ee-4073-939a-057163e7c69e")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR0113"
 			(at 201.93 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15247,7 +15257,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR061")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -15264,7 +15274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "caeb3ae9-0022-4225-b84d-22c60745023c")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR098"
 			(at 125.73 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -15324,7 +15334,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR099")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -15438,7 +15448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1bcb2a3-c37b-4aee-bc15-9846265c2b6c")
-		(property "Reference" "R40"
+		(property "Reference" "R29"
 			(at 173.99 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15522,7 +15532,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R40")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -15540,7 +15550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d33c433e-6616-4320-b975-55b5c56cdb65")
-		(property "Reference" "C5"
+		(property "Reference" "C40"
 			(at 186.69 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15626,7 +15636,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C5")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -15643,7 +15653,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d36595e9-825c-4e92-9bbb-bb7a929d8dcb")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR071"
 			(at 19.05 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -15703,7 +15713,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR017")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -15721,7 +15731,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d36df3d0-f782-4d88-b590-c5b02dd8d578")
-		(property "Reference" "C84"
+		(property "Reference" "C25"
 			(at 22.86 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15807,7 +15817,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C84")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -15936,7 +15946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5f633f0-c988-4109-972e-3bda681eb7c3")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR075"
 			(at 31.75 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -15996,7 +16006,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR010")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -16014,7 +16024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6972b9e-2e1c-4416-ab63-55cd26d97715")
-		(property "Reference" "C6"
+		(property "Reference" "C41"
 			(at 189.23 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16100,7 +16110,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C6")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -16118,7 +16128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8fbfc13-67eb-4f40-9c97-00025c393439")
-		(property "Reference" "L1"
+		(property "Reference" "L5"
 			(at 93.98 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16212,7 +16222,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "L1")
+					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -16230,7 +16240,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9124272-b192-40d0-a806-59dd5818594b")
-		(property "Reference" "R13"
+		(property "Reference" "R26"
 			(at 115.57 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16316,7 +16326,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R13")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -16333,7 +16343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db333b58-5b4e-4749-be59-228d5cbe85ca")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR0123"
 			(at 273.05 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -16393,7 +16403,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR066")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -16410,7 +16420,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de457f35-7eb2-40db-846f-48c3fd16a4a9")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR080"
 			(at 48.26 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -16470,7 +16480,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR067")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -16487,7 +16497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df131649-8d17-49db-9e39-af9cfa9e0cc8")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR077"
 			(at 43.18 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16547,7 +16557,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR084")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -16565,7 +16575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dff4d1e8-9bf0-42b3-98a3-70de3129ca83")
-		(property "Reference" "#PWR067`02"
+		(property "Reference" "#PWR067`01"
 			(at 171.45 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -16625,7 +16635,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR067`02")
+					(reference "#PWR067`01")
 					(unit 1)
 				)
 			)
@@ -16642,7 +16652,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e07b4316-3d42-4a17-8463-6c14c9c99066")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR086"
 			(at 60.96 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -16702,7 +16712,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR048")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -16720,7 +16730,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e63c4db6-24b9-497f-87b4-9e165ec6906e")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0119"
 			(at 238.76 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -16780,7 +16790,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0158")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -16798,7 +16808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e888cd30-012f-4d9f-a8db-4302a29f5cd6")
-		(property "Reference" "R26"
+		(property "Reference" "R33"
 			(at 241.3 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16882,7 +16892,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "R26")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -16900,7 +16910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea125725-c485-4e7d-9370-e54cea08459f")
-		(property "Reference" "C3"
+		(property "Reference" "C37"
 			(at 162.56 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16986,7 +16996,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C3")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -17003,7 +17013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecab581d-c06d-40f7-9280-e88f5543e762")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR069"
 			(at 19.05 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17063,7 +17073,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR016")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -17081,7 +17091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed9619cc-8bd6-41c7-b3df-0360d219897d")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0124"
 			(at 273.05 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -17141,7 +17151,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR076")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -17158,7 +17168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3a967a8-caf5-429d-85e8-f52970f68419")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR088"
 			(at 60.96 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17218,7 +17228,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR071")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -17236,7 +17246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3b280df-982e-4151-89c8-7fac2c211fd2")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR0103"
 			(at 158.75 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17297,7 +17307,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0173")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -17316,7 +17326,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4fe65b5-0c28-467d-a8a8-fd7c64ebe666")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR0126"
 			(at 281.94 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -17376,7 +17386,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR065")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -17394,7 +17404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f591560b-1f59-4d4f-8bec-1ca3e9ce7da0")
-		(property "Reference" "C16"
+		(property "Reference" "C32"
 			(at 52.07 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17480,7 +17490,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C16")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -17497,7 +17507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f805959e-c245-420e-9355-effa7f85928d")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR070"
 			(at 19.05 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17556,7 +17566,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0140")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -17670,7 +17680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fae167f2-957e-46ef-b1b9-54758e903daa")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR097"
 			(at 124.46 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17730,7 +17740,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR090")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -17846,7 +17856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fda8c5d1-8ce5-43fe-b149-2d46c619b475")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR0117"
 			(at 224.79 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -17906,7 +17916,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "#PWR0168")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -17924,7 +17934,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe392e2c-1a6c-4f1f-8960-33f8b886082b")
-		(property "Reference" "C20"
+		(property "Reference" "C30"
 			(at 46.99 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18010,7 +18020,7 @@
 		(instances
 			(project "rfsom01-pmic"
 				(path "/09b03cfe-cee0-482e-8263-f8bf062d55de/e3164bf2-604c-4896-b00e-cb216978c575"
-					(reference "C20")
+					(reference "C30")
 					(unit 1)
 				)
 			)
